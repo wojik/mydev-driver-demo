@@ -1,0 +1,17 @@
+# Artefakty kompilacji modułu jądra (Kbuild)
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+.tmp_versions/
+.*.cmd
+.module-common.o
+
+# Pliki systemowe / edytorskie
+.DS_Store
+*.swp
+*~
+.vscode/
