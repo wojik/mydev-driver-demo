@@ -13,7 +13,7 @@
 #define RING_SIZE   128
 
 MODULE_LICENSE("GPL");
-MODULE_AUTHOR("wkmk");
+MODULE_AUTHOR("wojik");
 MODULE_DESCRIPTION("Streaming Character Device (FIFO Ring Buffer) with transform modes and metrics");
 MODULE_VERSION("2.1");
 
